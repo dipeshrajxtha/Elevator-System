@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Lift_Assignment</id>
+    <version>1.0.0</version>
+    <authors>Lift_Assignment</authors>
+    <description>Package Description</description>
+    <repository type="git" commit="9595eeb7cd9c577568469867670d052f64bd1917" />
+    <dependencies>
+      <group targetFramework="net8.0-windows7.0" />
+    </dependencies>
+    <frameworkReferences>
+      <group targetFramework="net8.0-windows7.0">
+        <frameworkReference name="Microsoft.WindowsDesktop.App.WindowsForms" />
+      </group>
+    </frameworkReferences>
+  </metadata>
+  <files>
+    <file src="C:\Users\Dipesh Raj\OneDrive\Desktop\Manish Class\Code\Lift_Assignment\Lift_Assignment\bin\Debug\net8.0-windows\Lift_Assignment.runtimeconfig.json" target="lib\net8.0-windows7.0\Lift_Assignment.runtimeconfig.json" />
+    <file src="C:\Users\Dipesh Raj\OneDrive\Desktop\Manish Class\Code\Lift_Assignment\Lift_Assignment\bin\Debug\net8.0-windows\Lift_Assignment.dll" target="lib\net8.0-windows7.0\Lift_Assignment.dll" />
+  </files>
+</package>
